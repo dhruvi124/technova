@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%" fill="none">
+  <!-- Circular background badge (subtle off-white) -->
+  <circle cx="100" cy="100" r="96" fill="#FFFFFF" stroke="#EFE9DF" stroke-width="2"/>
+  
+  <!-- Flower Center: Golden Sun Arch -->
+  <path d="M 82 45 C 82 34 118 34 118 45 Z" fill="#FDB735"/>
+  <ellipse cx="100" cy="44" rx="19" ry="14" fill="#FDB735"/>
+  <rect x="75" y="44" width="50" height="4" fill="#FFFFFF"/>
+
+  <!-- Chamomile Petals (5 fan petals in soft beige #E8D2B3) -->
+  <!-- Center Petal (vertical) -->
+  <path d="M 95 50 C 95 72 90 92 100 106 C 110 92 105 72 105 50 Z" fill="#E8D2B3"/>
+  <!-- Left Inner Petal -->
+  <path d="M 94 49 C 83 66 68 82 77 96 C 88 88 95 70 99 49 Z" fill="#E8D2B3"/>
+  <!-- Right Inner Petal -->
+  <path d="M 106 49 C 117 66 132 82 123 96 C 112 88 105 70 101 49 Z" fill="#E8D2B3"/>
+  <!-- Left Outer Petal -->
+  <path d="M 92 48 C 72 58 48 68 53 79 C 67 77 82 66 94 48 Z" fill="#E8D2B3"/>
+  <!-- Right Outer Petal -->
+  <path d="M 108 48 C 128 58 152 68 147 79 C 133 77 118 66 106 48 Z" fill="#E8D2B3"/>
+
+  <!-- Botanical Leaves (2 curved wings in Botanical Blue #398EAC) -->
+  <!-- Left Leaf -->
+  <path d="M 98 165 C 98 135 75 105 32 105 C 32 145 65 165 98 165 Z" fill="#398EAC"/>
+  <!-- Right Leaf -->
+  <path d="M 102 165 C 102 135 125 105 168 105 C 168 145 135 165 102 165 Z" fill="#398EAC"/>
+</svg>
